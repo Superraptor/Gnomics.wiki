@@ -57,7 +57,34 @@ This is an alphabetical list of identifiers either included in _GNOMICS_ or plan
 * **DSSTox ID**, _Distributed Structure-Searchable Toxicity IDentifier_.
 
 # Ee
+* **ECHA InfoCard ID**, _European CHemicals Agency InfoCard IDentifier_.
+* **EHDAA ID**, _Human Developmental Anatomy Abstract IDentifier, version 1_.
+* **EHDAA2 ID**, _Human Developmental Anatomy Abstract IDentifier, version 2_.
+* **EID**, _Elsevier IDentifier_.
+* **EMA Product Number**, _European Medicines Agency Product Number_.
+* **EMAP ID**, _Edinburgh Mouse Atlas Project IDentifier_.
+* **EMAPA ID**, _Edinburgh Mouse Atlas Project Abstract IDentifier_.
+* **eMedicine ID**, _eMedicine IDentifier_.
+* **Encyclopædia Britannica Online ID**, _Encyclopædia Britannica Online IDentifier_.
+* **Ensembl Exon ID**, _Ensembl Exon IDentifier_.
+* **Ensembl Gene ID**, _Ensembl Gene IDentifier_.
+* **Ensembl Protein ID**, _Ensembl Protein IDentifier_.
+* **Ensembl Transcript ID**, _Ensembl Transcript IDentifier_.
+* **EOL ID**, _Encyclopedia Of Life IDentifier_.
+* **EPPO ID**, _European and mediterranean Plant Protection Organization IDentifier_.
+
 # Ff
+* **FAO ID**, _Fungal Anatomy Ontology IDentifier_.
+* **FBbt ID**, _FlyBase anatomy ontology IDentifier_.
+* **FBcv ID**, _FlyBase Controlled Vocabulary IDentifier_.
+* **FDA Approvded Name**, _Food and Drug Administration Approved Name_.
+* **FLOPO ID**, _FLOra Phenotype Ontology IDentifier_.
+* **FlyMine Primary Gene ID**, _FlyMine Primary Gene IDentifier_.
+* **FlyMine Secondary Gene ID**, _FlyMine Secondary Gene IDentifier_.
+* **FMA ID**, _Foundational Model of Anatomy IDentifier_.
+* **Freebase ID**, _Freebase IDentifier_.
+* **FYPO ID**, _Fission Yeast Phenotype Ontology IDentifier_.
+
 # Gg
 # Hh
 # Ii
