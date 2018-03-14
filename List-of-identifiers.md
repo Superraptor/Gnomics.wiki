@@ -1,0 +1,29 @@
+This is an alphabetical list of identifiers either included in _GNOMICS_ or planned to be included in _GNOMICS_.
+
+# 0-9
+# Aa
+# Bb
+# Cc
+# Dd
+# Ee
+# Ff
+# Gg
+# Hh
+# Ii
+# Jj
+# Kk
+# Ll
+# Mm
+# Nn
+# Oo
+# Pp
+# Qq
+# Rr
+# Ss
+# Tt
+# Uu
+# Vv
+# Ww
+# Xx
+# Yy
+# Zz
