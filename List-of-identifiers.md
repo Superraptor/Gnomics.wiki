@@ -44,6 +44,18 @@ This is an alphabetical list of identifiers either included in _GNOMICS_ or plan
 * **CVX**, _Vaccine administered Code_.
 
 # Dd
+* **DERMO ID**, _human DERMatological disease Ontology IDentifier_.
+* **DIP ID**, _Database of Interacting Proteins IDentifier_.
+* **DiseasesDB ID**, _Diseases DataBase IDentifier_.
+* **DisProt ID**, _database of Protein Disorder IDentifier_.
+* **DO Term**, _Disease Ontology Term_.
+* **DOI**, _Digital Object Identifier_.
+* **DOID**, _Disease Ontology IDentifier_.
+* **DRON**, _DRug Ontology IDentifier_.
+* **DrugBank ID**, _DrugBank IDentifier_.
+* **DrugCentral ID**, _DrugCentral IDentifier_.
+* **DSSTox ID**, _Distributed Structure-Searchable Toxicity IDentifier_.
+
 # Ee
 # Ff
 # Gg
