@@ -134,9 +134,97 @@ This is an alphabetical list of identifiers either included in _GNOMICS_ or plan
 * **IUPAC Name**.
 
 # Jj
+* **JAN**.
+* **JSTOR Topic ID**.
+
 # Kk
+* **KEGG COMPOUND ID**.
+* **KEGG DRUG ID**.
+* **KEGG DISEASE ID**.
+* **KEGG EC PATHWAY ID**.
+* **KEGG GENE ID**.
+* **KEGG KO PATHWAY ID**.
+* **KEGG MAP PATHWAY ID**.
+* **KEGG RN PATHWAY ID**.
+
 # Ll
+* **LCCN**.
+* **LCSH**.
+* **LINCS ID**.
+* **LOINC Code**.
+* **LOINC Code, Chinese**.
+* **LOINC Code, Dutch**.
+* **LOINC Code, English**.
+* **LOINC Code, Estonian**.
+* **LOINC Code, French**.
+* **LOINC Code, French, Belgian**.
+* **LOINC Code, French, Canadian**.
+* **LOINC Code, French, Swiss**.
+* **LOINC Code, German**.
+* **LOINC Code, German, Austrian**.
+* **LOINC Code, German, Swiss**.
+* **LOINC Code, Greek**.
+* **LOINC Code, Italian**.
+* **LOINC Code, Italian, Swiss**.
+* **LOINC Code, Korean**.
+* **LOINC Code, Portuguese, Brazil**.
+* **LOINC Code, Russian**.
+* **LOINC Code, Spanish**.
+* **LOINC Code, Spanish, Argentine**.
+* **LOINC Code, Spanish, Swiss**.
+* **LOINC Code, Turkish**.
+* **LT Control Number**.
+
 # Mm
+* **MA ID**.
+* **MedDRA ID**.
+* **MedDRA Term**.
+* **MedDRA Term, Czech**.
+* **MedDRA Term, Dutch**.
+* **MedDRA Term, French**.
+* **MedDRA Term, German**.
+* **MedDRA Term, Hungarian**.
+* **MedDRA Term, Italian**.
+* **MedDRA Term, Japanese**.
+* **MedDRA Term, Portuguese**.
+* **MedDRA Term, Spanish**.
+* **MedlinePlus ID**.
+* **MeSH Registry Number**.
+* **MeSH Term**.
+* **MeSH Term, Croatian**.
+* **MeSH Term, Czech**.
+* **MeSH Term, Dutch**.
+* **MeSH Term, English**.
+* **MeSH Term, Finnish**.
+* **MeSH Term, French**.
+* **MeSH Term, German**.
+* **MeSH Term, Italian**.
+* **MeSH Term, Japanese**.
+* **MeSH Term, Latvian**.
+* **MeSH Term, Norwegian**.
+* **MeSH Term, Polish**.
+* **MeSH Term, Portuguese**.
+* **MeSH Term, Russian**.
+* **MeSH Term, Spanish**.
+* **MeSH Term, Swedish**.
+* **MeSH Tree Number**.
+* **MeSH UID**.
+* **MF ID**.
+* **MFMO ID**.
+* **MFOMD ID**.
+* **MGI ID**.
+* **MINT ID**.
+* **MIRNAO ID**.
+* **MMDB ID**.
+* **MMSL ID**.
+* **Molecular Formula**.
+* **MonDO ID**.
+* **MouseMine Primary Gene ID**.
+* **MouseMine Secondary Gene ID**.
+* **MP ID**.
+* **MPATH ID**.
+* **MSW ID**.
+
 # Nn
 # Oo
 # Pp
