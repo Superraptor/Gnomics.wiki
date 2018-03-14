@@ -273,7 +273,29 @@ This is an alphabetical list of identifiers either included in _GNOMICS_ or plan
 * **Quora Topic ID**.
 
 # Rr
+* **Reactome ID**.
+* **Read Code, Clinical Terms Version 3**.
+* **RefSeq Protein Accession**.
+* **RefSeq RNA Accession**.
+* **RSID**.
+* **RTECS Number**.
+* **RXCUI**.
+
 # Ss
+* **SCHEMBL ID**.
+* **Scientific Name**.
+* **SMILES**.
+* **SMILES, Canonical**.
+* **SMILES, Isomeric**.
+* **SNOMED CT Concept ID**.
+* **SNOMED-CT US ID**.
+* **SNOMED International Version 3.5**.
+* **SNOMED-II, 1982 Update**.
+* **SPL Set ID**.
+* **SPTO ID**.
+* **STRING ID**.
+* **SYMP ID**.
+
 # Tt
 # Uu
 # Vv
