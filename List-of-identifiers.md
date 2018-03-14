@@ -297,8 +297,35 @@ This is an alphabetical list of identifiers either included in _GNOMICS_ or plan
 * **SYMP ID**.
 
 # Tt
+* **TA98 ID**.
+* **TA98 Latin Term**.
+* **TADS ID**.
+* **TAO ID**.
+* **TGMA ID**.
+* **Thesaurus of Psychological Index Terms ID**.
+
 # Uu
+* **UBERON ID**.
+* **UBERON Term**.
+* **UMLS CUI**.
+* **UMLS Term**.
+* **UNII**.
+* **UniProt Gene ID**.
+* **UniProtKB AC**.
+* **UniProtKB AC/ID**.
+* **UniProtKB ID**.
+* **UniRef100 ID**.
+* **UniRef50 ID**.
+* **UniRef90 ID**.
+* **UO ID**.
+* **UPI**.
+* **USAN**.
+* **USP**.
+* **UWDA ID**.
+
 # Vv
+* **Vega Gene ID**.
+
 # Ww
 # Xx
 # Yy
