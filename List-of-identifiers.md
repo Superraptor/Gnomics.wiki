@@ -118,6 +118,20 @@ This is an alphabetical list of identifiers either included in _GNOMICS_ or plan
 * **ICD-10-PCS Code**, _International Classification of Diseases, Tenth Revision, Procedure Coding System Code_.
 * **ICD-9-CM Code**, _International Classification of Diseases, Ninth Revision, Clinical Modification Code_.
 * **IDO ID**, _Infectious Disease Ontology IDentifier_.
+* **IEDB Epitope ID**.
+* **InChI**.
+* **InChI, Standard**.
+* **InChI Key**.
+* **InChI Key, Standard**.
+* **Index Fungorum ID**.
+* **INN**.
+* **internetmedicin.se ID**.
+* **ISBN**.
+* **ISBN-10**.
+* **ISBN-13**.
+* **ISBNdb Book ID**.
+* **ITIS TSN**.
+* **IUPAC Name**.
 
 # Jj
 # Kk
