@@ -318,15 +318,80 @@ This is an alphabetical list of identifiers either included in _GNOMICS_ or plan
 * **UniRef50 ID**.
 * **UniRef90 ID**.
 * **UO ID**.
-* **UPI**.
-* **USAN**.
-* **USP**.
-* **UWDA ID**.
+* **UPI**, _UniParc Identifier_.
+* **USAN**, _United States Adopted Name_.
+* **USP**, _United States Pharmacopeia_.
+* **UWDA ID**, _University of Washington Digital Anatomist IDentifier_.
 
 # Vv
-* **Vega Gene ID**.
+* **Vega Gene ID**, _Vega Gene IDentifier_.
+* **Vernacular Name**.
+* **VOID**, _Vaccine Ontology IDentifier_.
+* **VSAO ID**, _Vertebrate Skeletal Anatomy Ontology IDentifier_.
+* **VUID**, _VHA Unique IDentifier_.
+* **VT ID**, _Vertebrate Trait IDentifier_.
+* **VTO ID**, _Vertebrate Taxonomy Ontology IDentifier_.
 
 # Ww
+* **WBbt ID**, _WormBase anatomy ontology IDentifier_.
+* **Wikidata Accession**.
+* **WikiGene ID**, _WikiGene IDentifier_.
+* **WikiPathways ID**, _WikiPathways IDentifier_.
+* **Wikipedia Accession**.
+* **Wikipedia Accession, Arabic**.
+* **Wikipedia Accession, Azerbaijani**.
+* **Wikipedia Accession, Basque**.
+* **Wikipedia Accession, Breton**.
+* **Wikipedia Accession, Bosnian**.
+* **Wikipedia Accession, Catalan**.
+* **Wikipedia Accession, Chinese**.
+* **Wikipedia Accession, Chinese (Min Nan)**.
+* **Wikipedia Accession, Croatian**.
+* **Wikipedia Accession, Czech**.
+* **Wikipedia Accession, Danish**.
+* **Wikipedia Accession, Divehi**.
+* **Wikipedia Accession, Dutch**.
+* **Wikipedia Accession, English**.
+* **Wikipedia Accession, English (Simple)**.
+* **Wikipedia Accession, Esperanto**.
+* **Wikipedia Accession, Finnish**.
+* **Wikipedia Accession, French**.
+* **Wikipedia Accession, Galician**.
+* **Wikipedia Accession, Greek**.
+* **Wikipedia Accession, Hebrew**.
+* **Wikipedia Accession, Hungarian**.
+* **Wikipedia Accession, Indonesian**.
+* **Wikipedia Accession, Italian**.
+* **Wikipedia Accession, Japanese**.
+* **Wikipedia Accession, Korean**.
+* **Wikipedia Accession, Latin**.
+* **Wikipedia Accession, Latvian**.
+* **Wikipedia Accession, Lithuanian**.
+* **Wikipedia Accession, Macedonian**.
+* **Wikipedia Accession, Newari**.
+* **Wikipedia Accession, Norwegian**.
+* **Wikipedia Accession, Persian**.
+* **Wikipedia Accession, Polish**.
+* **Wikipedia Accession, Portuguese**.
+* **Wikipedia Accession, Romanian**.
+* **Wikipedia Accession, Russian**.
+* **Wikipedia Accession, Scots**.
+* **Wikipedia Accession, Serbo-Croatian**.
+* **Wikipedia Accession, Spanish**.
+* **Wikipedia Accession, Slovak**.
+* **Wikipedia Accession, Slovenian**.
+* **Wikipedia Accession, Swedish**.
+* **Wikipedia Accession, Telugu**.
+* **Wikipedia Accession, Thai**.
+* **Wikipedia Accession, Turkish**.
+* **Wikipedia Accession, Ukrainian**.
+* **Wikipedia Accession, Vietnamese**.
+* **WikiSkripta ID**, _WikiSkripta IDentifier_.
+
 # Xx
+* **XAO ID**, _Xenopus Anatomy Ontology IDentifier_.
+
 # Yy
 # Zz
+* **ZFA ID**, _ZebraFish Anatomy ontology IDentifier_.
+* **ZVG ID**.
