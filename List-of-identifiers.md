@@ -86,8 +86,39 @@ This is an alphabetical list of identifiers either included in _GNOMICS_ or plan
 * **FYPO ID**, _Fission Yeast Phenotype Ontology IDentifier_.
 
 # Gg
+* **GCN**, _Generic Code Number_.
+* **GCN_SEQNO**, _Generic Code SEQuence Number_.
+* **GeneCards ID**, _GeneCards IDentifier_.
+* **GeneReviews ID**, _GeneReviews IDentifier_.
+* **GENO ID**, _GENotype Ontology IDentifier_.
+* **GFC**, _Generic Formula Code_.
+* **GND ID**, _Gemeinsame NormDatei IDentifier_.
+* **GO Accession**, _Gene Ontology Accession_.
+* **GO Term**, _Gene Ontology Term_.
+* **Goodreads Book ID**, _Goodreads Book IDentifier_.
+* **Google Books Volume ID**, _Google Books Volume IDentifier_.
+* **GPPC**, _Generic Product Packing Code_.
+
 # Hh
+* **HAO ID**, _Hymenoptera Anatomy Ontology IDentifier_.
+* **HCPCS Code**, _Healthcare Common Procedure Coding System Code_.
+* **HGNC Gene ID**, _HUGO Gene Nomenclature Committee Gene IDentifier_.
+* **HGNC Gene Symbol**, _HUGO Gene Nomenclature Committee Gene Symbol_.
+* **HGVS ID**, _Human Genome Variation Society IDentifier_.
+* **HIC_SEQN**, _Hierarchical Ingredient Code SEQuence Number_.
+* **HMDB ID**, _Human Metabolome DataBase IDentifier_.
+* **HomoloGene ID**, _HomoloGene IDentifier_.
+* **HPA Accession**, _Human Protein Atlas Accession_.
+* **HPO ID**, _Human Phenotype Ontology IDentifier_.
+* **HPO Term**, _Human Phenotype Ontology Term_.
+* **HSAPDV ID**, _Homo SAPiens DeVelopmental stages IDentifier_.
+
 # Ii
+* **ICD-10-CM Code**, _International Classification of Diseases, Tenth Revision, Clinical Modification Code_.
+* **ICD-10-PCS Code**, _International Classification of Diseases, Tenth Revision, Procedure Coding System Code_.
+* **ICD-9-CM Code**, _International Classification of Diseases, Ninth Revision, Clinical Modification Code_.
+* **IDO ID**, _Infectious Disease Ontology IDentifier_.
+
 # Jj
 # Kk
 # Ll
