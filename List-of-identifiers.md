@@ -226,9 +226,52 @@ This is an alphabetical list of identifiers either included in _GNOMICS_ or plan
 * **MSW ID**.
 
 # Nn
+* **NBN System Key**.
+* **NCBI GeneID**.
+* **NCBI TaxID**.
+* **NCI Thesaurus ID**.
+* **NCT ID**.
+* **NDF-RT ID**.
+* **NDL Auth ID**.
+* **NEU ID**.
+* **NKCR AUT ID**.
+
 # Oo
+* **OAE ID**.
+* **OCLC Control Number**.
+* **OCVDAE ID**.
+* **OGG ID**.
+* **OLID**.
+* **OMIM Number**.
+* **OMP ID**.
+* **ORDO ID**.
+* **OVAE ID**.
+
 # Pp
+* **Paleobiology Database ID**.
+* **PatientPlus ID**.
+* **PATO ID**.
+* **PDB ID**.
+* **PDB Ligand ID**.
+* **PDBeChem ID**.
+* **Pharos Gene ID**.
+* **PII**.
+* **PIR ID**.
+* **PLANA ID**.
+* **PMCID**.
+* **PMID**.
+* **PO ID**.
+* **PR ID**.
+* **Project Gutenberg ID**.
+* **PSH**.
+* **PubChem AID**.
+* **PubChem CID**.
+* **PubChem SID**.
+* **PW ID**.
+
 # Qq
+* **Quora Topic ID**.
+
 # Rr
 # Ss
 # Tt
