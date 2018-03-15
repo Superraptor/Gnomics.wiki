@@ -305,38 +305,38 @@ This is an alphabetical list of identifiers either included in _GNOMICS_ or plan
 * **Thesaurus of Psychological Index Terms ID**.
 
 # Uu
-* **UBERON ID**.
-* **UBERON Term**.
-* **UMLS CUI**.
-* **UMLS Term**.
-* **UNII**.
-* **UniProt Gene ID**.
-* **UniProtKB AC**.
+* **UBERON ID**, _UBER anatomy ONtology IDentifier_. [UBERON<sup>NCBO</sup>, UBERON<sup>OLS</sup>]
+* **UBERON Term**, _UBER anatomy ONtology Term_. [UBERON<sup>NCBO</sup>, UBERON<sup>OLS</sup>]
+* **UMLS CUI**, _Unified Medical Language System Concept Unique Identifier_.
+* **UMLS Term**, _Unified Medical Language System Term_.
+* **UNII**, _UNique Ingredient Identifier_.
+* **UniProt Gene ID**, _UniProt Gene IDentifier_.
+* **UniProtKB AC**, _UniProt KnowledgeBase ACcession_.
 * **UniProtKB AC/ID**.
-* **UniProtKB ID**.
-* **UniRef100 ID**.
-* **UniRef50 ID**.
-* **UniRef90 ID**.
-* **UO ID**.
+* **UniProtKB ID**, _UniProt KnowledgeBase IDentifier_.
+* **UniRef100 ID**, _UniRef100 IDentifier_.
+* **UniRef50 ID**, _UniRef50 IDentifier_.
+* **UniRef90 ID**, _UniRef90 IDentifier_.
+* **UO ID**, _Units of measurement Ontology IDentifier_. [UO<sup>NCBO</sup>, UO<sup>OLS</sup>]
 * **UPI**, _UniParc Identifier_.
 * **USAN**, _United States Adopted Name_.
 * **USP**, _United States Pharmacopeia_.
-* **UWDA ID**, _University of Washington Digital Anatomist IDentifier_.
+* **UWDA ID**, _University of Washington Digital Anatomist IDentifier_. [UWDA<sup>UMLS</sup>]
 
 # Vv
 * **Vega Gene ID**, _Vega Gene IDentifier_.
 * **Vernacular Name**.
-* **VOID**, _Vaccine Ontology IDentifier_.
-* **VSAO ID**, _Vertebrate Skeletal Anatomy Ontology IDentifier_.
+* **VOID**, _Vaccine Ontology IDentifier_. [VO<sup>NCBO</sup>]
+* **VSAO ID**, _Vertebrate Skeletal Anatomy Ontology IDentifier_. [VSAO<sup>NCBO</sup>]
 * **VUID**, _VHA Unique IDentifier_.
-* **VT ID**, _Vertebrate Trait IDentifier_.
-* **VTO ID**, _Vertebrate Taxonomy Ontology IDentifier_.
+* **VT ID**, _Vertebrate Trait IDentifier_. [VT<sup>NCBO</sup>, VT<sup>OLS</sup>]
+* **VTO ID**, _Vertebrate Taxonomy Ontology IDentifier_. [VTO<sup>NCBO</sup>, VTO<sup>OLS</sup>]
 
 # Ww
-* **WBbt ID**, _WormBase anatomy ontology IDentifier_.
+* **WBbt ID**, _WormBase anatomy ontology IDentifier_. [WB-BT<sup>NCBO</sup>, WBBT<sup>OLS</sup>]
 * **Wikidata Accession**.
 * **WikiGene ID**, _WikiGene IDentifier_.
-* **WikiPathways ID**, _WikiPathways IDentifier_.
+* **WikiPathways ID**, _WikiPathways IDentifier_. [WIKIPATHWAYS<sup>NCBO</sup>]
 * **Wikipedia Accession**.
 * **Wikipedia Accession, Arabic**.
 * **Wikipedia Accession, Azerbaijani**.
@@ -389,9 +389,9 @@ This is an alphabetical list of identifiers either included in _GNOMICS_ or plan
 * **WikiSkripta ID**, _WikiSkripta IDentifier_.
 
 # Xx
-* **XAO ID**, _Xenopus Anatomy Ontology IDentifier_.
+* **XAO ID**, _Xenopus Anatomy Ontology IDentifier_. [XAO<sup>NCBO</sup>, XAO<sup>OLS</sup>]
 
 # Yy
 # Zz
-* **ZFA ID**, _ZebraFish Anatomy ontology IDentifier_.
+* **ZFA ID**, _ZebraFish Anatomy ontology IDentifier_. [ZFA<sup>NCBO</sup>, ZFA<sup>OLS</sup>]
 * **ZVG ID**.
