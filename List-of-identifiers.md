@@ -118,42 +118,42 @@ This is an alphabetical list of identifiers either included in _GNOMICS_ or plan
 * **ICD-10-PCS Code**, _International Classification of Diseases, Tenth Revision, Procedure Coding System Code_.
 * **ICD-9-CM Code**, _International Classification of Diseases, Ninth Revision, Clinical Modification Code_.
 * **IDO ID**, _Infectious Disease Ontology IDentifier_.
-* **IEDB Epitope ID**.
-* **InChI**.
-* **InChI, Standard**.
-* **InChI Key**.
-* **InChI Key, Standard**.
-* **Index Fungorum ID**.
-* **INN**.
-* **internetmedicin.se ID**.
-* **ISBN**.
-* **ISBN-10**.
-* **ISBN-13**.
-* **ISBNdb Book ID**.
-* **ITIS TSN**.
-* **IUPAC Name**.
+* **IEDB Epitope ID**, _Immune Epitope DataBase Epitope IDentifier_.
+* **InChI**, _IUPAC International Chemical Identifier_.
+* **InChI, Standard**, _Standard IUPAC International Chemical Identifier_.
+* **InChI Key**, _IUPAC International Chemical Identifier Key_.
+* **InChI Key, Standard**, _Standard IUPAC International Chemical Identifier Key_.
+* **Index Fungorum ID**, _Index Fungorum IDentifier_.
+* **INN**, _International Nonproprietary Name_.
+* **internetmedicin.se ID**, _internetmedicin.se IDentifier_.
+* **ISBN**, _International Standard Book Number_.
+* **ISBN-10**, _International Standard Book Number, 10_.
+* **ISBN-13**, _International Standard Book Number, 13_.
+* **ISBNdb Book ID**, _International Standard Book Number database Book IDentifier_.
+* **ITIS TSN**, _Integrated Taxonomic Information System Taxonomic Serial Number_.
+* **IUPAC Name**, _International Union of Pure and Applied Chemistry Name_.
 
 # Jj
-* **JAN**.
-* **JSTOR Topic ID**.
+* **JAN**, _Japanese Accepted Name_.
+* **JSTOR Topic ID**, _Journal STORage Topic IDentifier_.
 
 # Kk
-* **KEGG COMPOUND ID**.
-* **KEGG DRUG ID**.
-* **KEGG DISEASE ID**.
-* **KEGG EC PATHWAY ID**.
-* **KEGG GENE ID**.
-* **KEGG KO PATHWAY ID**.
-* **KEGG MAP PATHWAY ID**.
-* **KEGG RN PATHWAY ID**.
+* **KEGG COMPOUND ID**, _Kyoto Encyclopedia of Genes and Genomes Compound IDentifier_.
+* **KEGG DRUG ID**, _Kyoto Encyclopedia of Genes and Genomes Drug IDentifier_.
+* **KEGG DISEASE ID**, _Kyoto Encyclopedia of Genes and Genomes Disease IDentifier_.
+* **KEGG EC PATHWAY ID**, _Kyoto Encyclopedia of Genes and Genomes reference metabolic pathway highlighting EC numbers Pathway IDentifier_.
+* **KEGG GENE ID**, _Kyoto Encyclopedia of Genes and Genomes Gene IDentifier_.
+* **KEGG KO PATHWAY ID**, _Kyoto Encyclopedia of Genes and Genomes reference pathway highlighting KOs Pathway IDentifier_.
+* **KEGG MAP PATHWAY ID**, _Kyoto Encyclopedia of Genes and Genomes MAnually Drawn reference Pathway Pathway IDentifier_.
+* **KEGG RN PATHWAY ID**, _Kyoto Encyclopedia of Genes and Genomes reference metabolic pathway highlighting ReactioNs Pathway IDentifier_.
 
 # Ll
-* **LCCN**.
-* **LCSH**.
-* **LINCS ID**.
-* **LOINC Code**.
-* **LOINC Code, Chinese**.
-* **LOINC Code, Dutch**.
+* **LCCN**, _Library of Congress Control Number_.
+* **LCSH**, _Library of Congress Subject Heading_.
+* **LINCS ID**, _Library of Integrated Network-based Cellular Signatures IDentifier_.
+* **LOINC Code**, _Logical Observation Identifier Names and Codes Code_.
+* **LOINC Code, Chinese**, _Chinese Logical Observation Identifier Names and Codes Term_.
+* **LOINC Code, Dutch**, _Dutch Logical Observation Identifier Names and Codes Term_.
 * **LOINC Code, English**.
 * **LOINC Code, Estonian**.
 * **LOINC Code, French**.
@@ -173,11 +173,11 @@ This is an alphabetical list of identifiers either included in _GNOMICS_ or plan
 * **LOINC Code, Spanish, Argentine**.
 * **LOINC Code, Spanish, Swiss**.
 * **LOINC Code, Turkish**.
-* **LT Control Number**.
+* **LT Control Number**, _LibraryThing Control Number_.
 
 # Mm
-* **MA ID**.
-* **MedDRA ID**.
+* **MA ID**, _Mouse Anatomy IDentifier_. [MA<sup>NCBO</sup>, MA<sup>OLS</sup>]
+* **MedDRA ID**, _Medical Dictionary for Regulatory Activities IDentifier_. [MEDDRA<sup>NCBO</sup>, MDR<sup>UMLS</sup>]
 * **MedDRA Term**.
 * **MedDRA Term, Czech**.
 * **MedDRA Term, Dutch**.
